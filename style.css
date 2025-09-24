@@ -1,0 +1,227 @@
+
+.bluecolor {
+  background-color: #393186; /* Bootstrap primary color */
+  
+}
+.tetblue {
+  color: #393186; /* Bootstrap primary color */
+  
+}
+
+
+/* Your custom button */
+.btn.bluecolor {
+  background-color: #393186;  /* pick your blue */
+  color: #fff;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* On hover */
+.btn.bluecolor:hover {
+  background-color: #0056b3;  /* darker shade of blue */
+  color: #fff;                /* keep text white */
+  transform: translateY(-2px); /* subtle lift */
+}
+
+/* On active (click) */
+.btn.bluecolor:active {
+  background-color: #004080;
+  transform: translateY(0);
+}
+
+
+/* Banner Fullscreen */
+.banner {
+  position: relative;
+  width: 100%;
+  height: 88vh; /* full screen */
+  overflow: hidden;
+}
+
+/* Video Background */
+.video-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  object-fit: cover; /* fills the screen without distortion */
+  z-index: -1;
+}
+
+/* Overlay */
+.overlay {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* dark overlay */
+  padding: 20px;
+}
+
+
+
+/* about css */
+
+.about img {
+  max-width: 80%;   /* shrink a bit */
+  height: auto;
+  display: block;
+  margin: 0 auto;   /* center inside column */
+}
+
+
+
+.btn-red {
+  background-color: #d51219;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-red:hover {
+  background-color: #b10f16; /* slightly darker on hover */
+  
+}
+
+
+
+
+  .mission-vision-card {
+    background-color: #e6e9f8;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .mission-vision-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 767px) {
+    .mission-vision-card {
+      padding: 30px 20px;
+    }
+  }
+
+
+    .facility-card {
+    border-radius: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .facility-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+
+
+
+   #achievements .card {
+    border-radius: 15px;
+    background-color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  #achievements .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+  #achievements h3 {
+    color: #d51219; /* Achievement number color */
+  }
+
+
+  
+.contact-card {
+  background-color: #e6e9f8;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.contact-card .form-control, 
+.contact-card .form-select,
+.contact-card textarea {
+  border-radius: 8px;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.contact-card .form-control:focus, 
+.contact-card .form-select:focus,
+.contact-card textarea:focus {
+  border-color: #393186;
+  box-shadow: 0 0 8px rgba(57,49,134,0.3);
+}
+
+.btn-submit {
+  background-color: #d51219;
+  color: #fff;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 8px;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-submit:hover {
+  background-color: #b10f16;
+  transform: scale(1.05);
+}
+
+.contact-info i {
+  color: #d51219;
+  font-size: 1.2rem;
+}
+
+
+.contact-info i {
+  color: #d51219;
+}
+
+.contact-info h6 {
+  color: #393186;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px; /* adjust based on header height */
+}
+@media screen and (max-width: 768px) {
+  html {
+    scroll-padding-top:350px; /* adjust for smaller headers on mobile */
+  }
+  
+}
+
+
+
+/* Add spacing between slick slides */
+.events-carousel .slick-slide {
+  padding: 0 10px; /* horizontal gap */
+}
+
+.events-carousel .slick-list {
+  margin: 0 -10px; /* compensate for padding so alignment stays */
+}
+
+
+
+
